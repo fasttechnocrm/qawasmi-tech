@@ -1,0 +1,544 @@
+CELINE · Al Qawasmi Tech — voice scripts / نصوص المقاطع الصوتية
+270 clips: audio-arabic/ (Jordanian Arabic) + audio-english/ (English)
+
+[t-home-0.mp3]
+AR (6.46s): أهلا وسهلا فيك بالقواسمي تيك! أنا سيلين، مساعدتك الذكية، ويسعدني أكون معك اليوم.
+EN (8.05s): Hello, and welcome to Al Qawasmi Tech. I'm Celine, your smart assistant, and it's a pleasure to have you with us today.
+
+[t-home-1.mp3]
+AR (9.34s): إحنا الوكيل الرسمي لـ FILMBASE بالأردن، وبنقدّملك أحدث حلول العرض: شاشات LED شفافة، زجاج ذكي، وشاشات طائرة.
+EN (10.14s): We are the official FILMBASE agent in Jordan, bringing you the latest display solutions: transparent LED, smart glass and flying displays.
+
+[t-home-2.mp3]
+AR (8.77s): تفضّل تجوّل بالصفحة على راحتك، وكل ما توصل لقسم جديد بعرّفك عليه. وإذا عندك أي سؤال، اضغط عليّ واسألني.
+EN (8.98s): Please browse at your own pace; each time you reach a new section, I'll introduce it. And if you have any question, simply tap on me and ask.
+
+[t-pixelStory-0.mp3]
+AR (7.98s): كل شاشة بتبدأ من بكسل واحد، وبعدها الوحدات بتتجمّع بدقة عالية لتصير جدار بصري متكامل.
+EN (9.24s): Every display begins with a single pixel; then precision-built modules come together to form one seamless visual wall.
+
+[t-pixelStory-1.mp3]
+AR (7.73s): وهاي الدقة بكل بكسل هي اللي بتعطي الصورة حضورها، وبتخلّي واجهتك تجربة بتستاهل المشاهدة.
+EN (9.48s): That precision in every pixel is what gives the picture its presence, and turns your facade into an experience worth watching.
+
+[t-products-0.mp3]
+AR (9.13s): هون بتلاقي كل حلولنا: الفيلم الذكي، الزجاج الذكي، الأبواب والشبابيك الذكية، وشاشات LED الشفافة والمرنة.
+EN (10.43s): Here you'll find our full range: smart film, switchable glass, smart doors and windows, and transparent and flexible LED film.
+
+[t-products-1.mp3]
+AR (9.76s): وعنّا كمان الميديا جلاس، الشاشات الطائرة، أفلام سايبربنك لواجهات الأبراج، وشاشات MLS للداخل والخارج.
+EN (12.67s): We also offer Media Glass, flying displays, Cyberpunk film for tower facades, and MLS LED cabinets for indoor and outdoor use.
+
+[t-products-2.mp3]
+AR (9.08s): بتقدر تفلتر حسب النوع، تفتح تفاصيل أي منتج، وتضيفه لسلة طلباتك. وإذا احترت، اسألني وأنا برشّحلك الأنسب.
+EN (10.65s): You can filter by type, open any product's details, and add it to your request cart. And if you're unsure, just ask me and I'll recommend the best fit.
+
+[t-filmbaseSolutions-0.mp3]
+AR (9.99s): وهون حلول القواسمي مع FILMBASE: شاشات LED شفافة بتحوّل الواجهة الزجاجية لمساحة عرض، ومن غير ما تحجب الرؤية.
+EN (10.18s): And here are the Al Qawasmi and FILMBASE solutions: transparent LED that turns a glass facade into a display surface, without blocking the view.
+
+[t-filmbaseSolutions-1.mp3]
+AR (8.83s): والزجاج الذكي وأفلام الخصوصية: بكبسة زر بيتحوّل الزجاج من شفاف لمعتم، وهاد مثالي للمكاتب والفنادق والعيادات.
+EN (10.72s): Then there's smart glass and privacy film: at the touch of a button, glass switches from clear to frosted, ideal for offices, hotels and clinics.
+
+[t-filmbaseSolutions-2.mp3]
+AR (5.92s): وطبعاً الشاشات الطائرة للعروض الجوية والليلية، واللي بتوصل لارتفاع ثلاثمية متر.
+EN (8.32s): And of course, flying displays for aerial and night shows, reaching altitudes of up to three hundred metres.
+
+[t-configurator-0.mp3]
+AR (8.87s): بهاد القسم بتصمّم شاشتك بنفسك: اختار النوع، وبيئة الاستخدام، والعرض والارتفاع، وطريقة التركيب.
+EN (9.27s): In this section you design your own display: choose the type, the environment, the width and height, and the installation method.
+
+[t-configurator-1.mp3]
+AR (7.26s): وبتشوف مباشرة مساحة العرض وعدد البكسلات التقريبي، وبعدها بتطلب عرض سعر لنفس التصميم.
+EN (8.12s): You'll instantly see the display area and the approximate pixel matrix, and then you can request a quote for that exact design.
+
+[t-services-0.mp3]
+AR (8.32s): إحنا معك بكل مرحلة من مشروعك: استشارة فنية، تركيب احترافي، وإعداد ومعايرة للشاشات.
+EN (9.91s): We're with you at every stage of your project: technical consultation, professional installation, and display configuration and calibration.
+
+[t-services-1.mp3]
+AR (9.44s): وبعد التشغيل ما بنتركك: عنّا صيانة ودعم مستمر، وتطوير أنظمة عرض، وحلول إعلانية مخصّصة حسب رؤيتك.
+EN (11.36s): And after power-on, we stay by your side with ongoing maintenance and support, signage systems development, and custom solutions built around your vision.
+
+[t-applications-0.mp3]
+AR (7.91s): شوف كيف المساحات بتتحوّل لتجارب بصرية بتلفت الأنظار: مباني تجارية، محلات تجزئة، ومكاتب شركات.
+EN (8.54s): See how spaces become visual experiences that turn heads: commercial buildings, retail stores and corporate offices.
+
+[t-applications-1.mp3]
+AR (5.91s): هاي تطبيقات توضيحية لحلولنا، واضغط على أي وحدة منها لتشوف المنتجات المناسبة إلها.
+EN (6.68s): These are illustrative applications of our solutions; select any of them to see the products that suit it.
+
+[t-about-0.mp3]
+AR (9.63s): القواسمي تيك هي الوكيل الرسمي لـ FILMBASE بالأردن، ومتخصصين بشاشات LED الشفافة، والزجاج الذكي، والشاشات الطائرة.
+EN (9.43s): Al Qawasmi Tech is the official FILMBASE agent in Jordan, specialising in transparent LED, smart glass and flying displays.
+
+[t-about-1.mp3]
+AR (10.08s): وبنقدّم الاستشارة الفنية، وتقييم الموقع، والتخصيص والتركيب، ودعم ما بعد البيع. هدفنا نعطي رؤيتك حضور استثنائي.
+EN (12.75s): We provide technical consultation, site assessment, customisation, installation and after-sales support. Our goal is to give your vision an exceptional presence.
+
+[t-contact-0.mp3]
+AR (8.29s): جاهز تبدأ مشروعك؟ مشروعك الجاي ببلّش بمحادثة. اتصل فينا مباشرة، أو راسلنا على الانستجرام.
+EN (8.16s): Ready to begin? Your next project starts with a conversation. Call us directly, or message us on Instagram.
+
+[t-contact-1.mp3]
+AR (6.05s): وبتشرّفنا بزيارتك بعمّان، خلدا، شارع وصفي التل. أهلا وسهلا فيك بأي وقت.
+EN (7.64s): And we'd be delighted to welcome you in Amman, Khalda, on Wasfi Al-Tal Street. You're welcome any time.
+
+[x-thanks.mp3]
+AR (4.8s): العفو، على راسي! أنا موجودة بأي وقت بتحتاجني. يومك سعيد.
+EN (5.24s): You're most welcome! I'm here whenever you need me. Have a wonderful day.
+
+[x-back.mp3]
+AR (5.23s): أهلا برجعتك! نوّرت القواسمي تيك من جديد، وأنا سيلين بخدمتك.
+EN (6.7s): Welcome back! It's lovely to see you again at Al Qawasmi Tech. Celine is at your service.
+
+[x-add1.mp3]
+AR (3.76s): اختيار موفّق! ضفتلك إياه على سلة طلباتك.
+EN (3.76s): An excellent choice! It's been added to your request cart.
+
+[x-add2.mp3]
+AR (4.26s): ممتاز! وبتقدر تجهّز طلب عرض السعر من السلة بأي وقت.
+EN (4.81s): Wonderful! You can prepare your quote request from the cart whenever you like.
+
+[x-chat.mp3]
+AR (5.37s): تفضّل، أنا سامعتك. اكتبلي سؤالك أو احكيلي إياه، وبجاوبك فوراً.
+EN (5.75s): Please, go ahead. Type your question or say it aloud, and I'll answer right away.
+
+[k-hello.mp3]
+AR (5.61s): أهلا وسهلا فيك! أنا سيلين من القواسمي تيك. كيف بقدر أساعد حضرتك اليوم؟
+EN (5.78s): Hello and welcome! I'm Celine from Al Qawasmi Tech. How may I help you today?
+
+[k-how.mp3]
+AR (4.89s): الحمد لله تمام، تسلم على سؤالك! خبّرني، كيف بقدر أخدمك اليوم؟
+EN (5.33s): I'm very well, thank you for asking! Tell me, how may I assist you today?
+
+[k-who.mp3]
+AR (11.33s): أنا سيلين، المساعدة الذكية بالقواسمي تيك. شغلتي أساعدك تختار حل العرض المناسب لمشروعك، وأجاوبك عن المنتجات والخدمات وعروض الأسعار.
+EN (13.9s): I'm Celine, the smart assistant at Al Qawasmi Tech. My role is to help you choose the right display solution for your project, and to answer your questions about our products, services and quotes.
+
+[k-price.mp3]
+AR (12.36s): أسعارنا بتتحدد لكل مشروع لحاله، حسب نوع المنتج والمقاس والمواصفات. اضغط على «اطلب عرض سعر»، أو تواصل مع فريقنا، وبنجهّزلك عرض مخصّص إلك.
+EN (14.7s): Our pricing is confirmed for each project individually, based on the product type, size and specifications. Select “Request a quote”, or contact our team, and we'll prepare a tailored offer for you.
+
+[k-quote.mp3]
+AR (12.75s): طلب عرض السعر سهل: عبّي النموذج ببياناتك ونوع الشاشة والمقاسات، ونزّل مسودة الطلب على جهازك، وبعدها ابعتلنا إياها أو اتصل فينا لنأكّدلك التفاصيل.
+EN (12.63s): Requesting a quote is simple: fill in the form with your details, display type and dimensions, download the request draft to your device, then send it to us or call us to confirm the details.
+
+[k-design.mp3]
+AR (9.87s): بقسم «صمّم شاشتك» بتختار النوع والمقاسات وطريقة التركيب، وبتشوف المواصفات مباشرة قدامك، وبعدها بتطلب عرض سعر لنفس التصميم.
+EN (12.47s): In the “Design your display” section, you choose the type, dimensions and installation method, see the specifications live, and then request a quote for that exact design.
+
+[k-services.mp3]
+AR (12.17s): خدماتنا بتغطي كل المشروع: استشارات تقنية، تركيب احترافي، إعداد ومعايرة الشاشات، تطوير أنظمة العرض، صيانة ودعم، وحلول إعلانية مخصّصة.
+EN (16.03s): Our services cover the entire project: technical consultation, professional installation, display configuration and calibration, signage systems development, maintenance and support, and custom display solutions.
+
+[k-install.mp3]
+AR (11.89s): التركيب بيعمله فريق متخصص، بعد ما نراجع الموقع والتوصيلات الكهربائية والهيكل الحامل. بنخطّط بدقة، وبنركّب بأمان، وبنسلّمك الشاشة شغّالة بالكامل.
+EN (14.61s): Installation is carried out by a specialised team, following a review of the site, the power connections and the supporting structure. We plan precisely, install safely, and hand over your display fully commissioned.
+
+[k-maintain.mp3]
+AR (6.89s): أكيد، بنقدّم صيانة ودعم فني مستمر بعد البيع، لنحافظ على أداء شاشاتك بأفضل حال.
+EN (9.12s): Certainly. We provide ongoing maintenance and after-sales technical support, to keep your displays performing at their best.
+
+[k-warranty.mp3]
+AR (11.17s): الضمان بيختلف حسب المنتج: أفلام FILMBASE الذكية ضمانها عشر سنين، وسلسلة Eco سنتين. وباقي المنتجات بنأكّدلك ضمانها بعرض السعر.
+EN (12.57s): The warranty depends on the product: FILMBASE smart films carry a ten-year warranty, and the Eco series two years. For other products, the warranty is confirmed in your quotation.
+
+[k-contact.mp3]
+AR (14.19s): يسعدنا تواصلك معنا! اتصل فينا على الرقم 0778600200، أو راسلنا على انستجرام filmbase.jo، أو من قسم «تواصل معنا» بآخر الصفحة.
+EN (16.54s): We'd be delighted to hear from you. Call us on 077 860 0200, message us on Instagram at filmbase.jo, or use the Contact section at the bottom of the page.
+
+[k-location.mp3]
+AR (6.95s): موقعنا بعمّان، خلدا، شارع وصفي التل. وبتقدر تحجز موعد لزيارتنا باتصال بسيط.
+EN (8.25s): We're located in Amman, Khalda, on Wasfi Al-Tal Street. You can book an appointment to visit us with a quick call.
+
+[k-order.mp3]
+AR (11.44s): الطلب سهل: ضيف المنتجات اللي بتهمّك لسلة الطلبات، جهّز مسودة الطلب ونزّلها، وفريقنا بيأكّد معك المواصفات والسعر. وما في دفع إلكتروني عالموقع حالياً.
+EN (15.77s): Ordering is simple: add the products you're interested in to your request cart, prepare and download the order draft, and our team will confirm the specifications and price with you. There is no online payment on the site at present.
+
+[k-about.mp3]
+AR (14.33s): القواسمي تيك مقرّها عمّان، وهي الوكيل الرسمي لـ FILMBASE بالأردن. متخصصين بشاشات LED الشفافة والزجاج الذكي والشاشات الطائرة، مع فريق تقني متخصص ودعم ما بعد البيع.
+EN (15.27s): Al Qawasmi Tech is based in Amman and is the official FILMBASE agent in Jordan. We specialise in transparent LED, smart glass and flying displays, backed by a specialised technical team and after-sales support.
+
+[k-catalog.mp3]
+AR (21.4s): عنّا عشر فئات من الحلول: الفيلم الذكي، الزجاج الذكي، الأبواب والشبابيك الذكية، LED فيلم الشفاف، الميديا جلاس، الفيلم المرن، الشاشات الطائرة، سايبربنك، منتجات خاصة، وشاشات MLS. احكيلي وين بدك تستخدم الشاشة، وبرشّحلك الأنسب.
+EN (21.43s): We offer ten solution categories: smart film, switchable glass, smart doors and windows, transparent LED film, Media Glass, flexible film, flying displays, Cyberpunk film, special products, and MLS cabinets. Tell me where the display will be used, and I'll recommend the best fit.
+
+[k-rec.mp3]
+AR (10.88s): على راسي! بس خبّرني: وين بدك تستخدمها؟ داخل المبنى، برّا، ولا على واجهة زجاجية؟ وشو المقاس التقريبي؟ وأنا برشّحلك الحل الأنسب.
+EN (12.46s): With pleasure! Just tell me: where will it be used; indoors, outdoors, or on a glass facade? And what is the approximate size? I'll then recommend the most suitable solution.
+
+[k-heat.mp3]
+AR (9.98s): للواجهات المعرّضة للشمس عنّا فيلم Warrior، بيتحمّل حرارة لحد مية وخمس درجات، ومثالي للواجهات الجنوبية والبيوت الزجاجية.
+EN (12.63s): For sun-facing facades, we offer the Warrior film, which withstands heat of up to one hundred and five degrees Celsius; ideal for south-facing facades and glasshouses.
+
+[k-cmp.mp3]
+AR (12.99s): الفرق بسيط: الفيلم الذكي بينلصق على زجاجك الموجود، من غير ما تغيّر الزجاج. أما الزجاج الذكي فبيجي لوح جاهز والفيلم مدموج جوّاته، وهاد أنسب للمشاريع الجديدة.
+EN (14.89s): The difference is simple: smart film is applied to your existing glass, with no need to replace it. Switchable glass comes as a finished panel with the film laminated inside, which suits new projects best.
+
+[k-pnlc.mp3]
+AR (13.88s): بالفيلم العادي PDLC، الزجاج بيكون معتم والكهربا مطفية، وبيصير شفاف لما تشغّله. أما Reverse أو PNLC فبالعكس: شفاف والكهربا مقطوعة، ومعتم لما تشغّله.
+EN (16.35s): With standard PDLC film, the glass is frosted when the power is off and turns clear when switched on. Reverse, or PNLC, works the other way round: clear when the power is off, and frosted when switched on.
+
+[k-pitch.mp3]
+AR (12.76s): الرقم بعد حرف P هو المسافة بين البكسلات بالملّيمتر. كل ما صغر الرقم، الصورة أدقّ وبتنشاف من قريب. وكل ما كبر، الشفافية أعلى وبتناسب المشاهدة من بعيد.
+EN (14.4s): The number after the letter P is the distance between pixels, in millimetres. The smaller the number, the sharper the image for close viewing; the larger it is, the higher the transparency, suited to viewing from a distance.
+
+[k-power.mp3]
+AR (7.39s): الفيلم الذكي استهلاكه قليل جداً، ما بيزيد عن خمسة واط للمتر المربع، وعمره التشغيلي مية ألف ساعة.
+EN (9.01s): Smart film uses very little power, no more than five watts per square metre, with a service life of one hundred thousand hours.
+
+[k-consult.mp3]
+AR (9.69s): أكيد! بتقدر تحجز استشارة فنية مع فريقنا، بندرس مساحتك وبنقترحلك التقنية الأنسب. اتصل فينا أو عبّي نموذج التواصل.
+EN (11.38s): Of course! You can book a technical consultation with our team; we'll study your space and suggest the most suitable technology. Call us, or fill in the contact form.
+
+[k-human.mp3]
+AR (12.23s): أكيد، فريقنا بيسعده يحكي معك مباشرة. اتصل على الرقم 0778600200، أو راسلنا على الانستجرام.
+EN (11.66s): Certainly; our team would be glad to speak with you directly. Please call 077 860 0200, or message us on Instagram.
+
+[k-detail.mp3]
+AR (7.91s): هاي التفاصيل بتتحدد حسب كل مشروع، وفريقنا بيأكّدلك إياها بدقة بعرض السعر. بتحب تتواصل معهم مباشرة؟
+EN (9.13s): Those details are confirmed for each project, and our team will set them out precisely in your quotation. Would you like to contact them directly?
+
+[k-fb.mp3]
+AR (12.27s): عفواً، ما فهمت سؤالك منيح. بقدر أساعدك بأنواع المنتجات، الأسعار وعروض السعر، التركيب والضمان، وطرق التواصل. جرّب تسألني بطريقة ثانية.
+EN (12.49s): I'm sorry, I didn't quite catch that. I can help with our products, pricing and quotes, installation and warranty, and how to reach us. Could you try asking in another way?
+
+[k-fb2.mp3]
+AR (14.89s): لسا مش واضح عليّ سؤالك، وما بدي أعطيك معلومة مش دقيقة. الأفضل تتواصل مع فريقنا مباشرة على الرقم 0778600200، وبيجاوبوك على كل التفاصيل.
+EN (16.2s): I'm still not certain I understand, and I wouldn't want to give you inaccurate information. It would be best to contact our team directly on 077 860 0200; they'll answer every detail.
+
+[k-off.mp3]
+AR (4.23s): أنا هون لأساعدك بكل شي بيخص حلول القواسمي تيك وشاشاتها بس.
+EN (5.24s): I'm here to help only with Al Qawasmi Tech's displays and solutions.
+
+[c-smartfilm.mp3]
+AR (19.08s): الفيلم الذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. عنّا سلسلة Eco الاقتصادية بشفافية لحد ستة وتسعين بالمية، وسلسلة FILMBASE الفاخرة بضمان عشر سنين، وأنواع خاصة مقاومة للحرارة والخدش، وملوّنة، وحتى للسيارات.
+EN (22.67s): Smart film switches from frosted to clear at the touch of a button, and is applied to your existing glass. We offer the economical Eco series with up to ninety-six percent transparency, the premium FILMBASE series with a ten-year warranty, and special types that are heat-resistant, scratch-resistant, coloured, and even made for cars.
+
+[c-smartglass.mp3]
+AR (17.63s): الزجاج الذكي المصنّع بيجيك جاهز والفيلم مدموج جوّاته، بسماكات أربعة زائد أربعة، خمسة زائد خمسة، وثمانية زائد ثمانية ملم، وبمقاسات بتوصل لمترين بأربعة متار. وعنّا زجاج خاص للواجهات، وزجاج فني ملوّن.
+EN (17.81s): Switchable glass arrives ready-made with the film laminated inside, in four-plus-four, five-plus-five and eight-plus-eight millimetre builds, and in sizes of up to two by four metres. We also offer facade glass and coloured art glass.
+
+[c-doors.mp3]
+AR (13.93s): عنّا أبواب وشبابيك ذكية بفيلم الخصوصية المدموج: باب طيّ، باب سحّاب بإطار نحيف، قواطع خصوصية للمكاتب، وشبابيك ذكية حتى مع منخل مدموج. وكلها بتتفصّل حسب مقاساتك.
+EN (16.71s): We offer smart doors and windows with integrated privacy film: folding doors, ultra-slim sliding doors, privacy partitions for offices, and smart windows, even with a built-in insect screen. All are made to your measurements.
+
+[c-ledfilm.mp3]
+AR (16.39s): LED فيلم الشفاف شاشة رقيقة جداً بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. متوفّر من P4 لحد P40، بشفافية بتوصل لخمسة وتسعين بالمية، وسطوع بيوصل لخمس آلاف nits.
+EN (18.66s): Transparent LED film is an ultra-thin display that sticks or hangs on glass, showing your content without blocking the view. It's available from P4 to P40, with transparency of up to ninety-five percent and brightness of up to five thousand nits.
+
+[c-mediaglass.mp3]
+AR (12.07s): الميديا جلاس شاشة LED مدموجة جوّا الزجاج نفسه. موديل Luxurious للمولات والمحلات، وموديل Skyscraper للأبراج وواجهات الستائر الزجاجية.
+EN (14.28s): Media Glass is an LED display embedded inside the glass itself. The Luxurious model is designed for malls and retail, and the Skyscraper model for high-rise facades and glass curtain walls.
+
+[c-flexfilm.mp3]
+AR (10.91s): الفيلم المرن LED Film-F معمول للزجاج المنحني، وبتقدر تقصّه وتوصّله بأي شكل بدك إياه. متوفّر من P6 لحد P20.
+EN (10.84s): Flexible LED Film-F is made for curved glass, and can be cut and joined into any shape you wish. It's available from P6 to P20.
+
+[c-flying.mp3]
+AR (16.09s): الشاشات الطائرة خفيفة جداً، وزنها بيبلّش من أقل من أربعة كيلو للمتر المربع، ومخصّصة للعروض الجوية والليلية. بتبلّش من ارتفاع ثمانية متار، وبتوصل لثلاثمية متر، وهاد رقم قياسي بموسوعة جينيس.
+EN (16.57s): Flying displays are ultra-light, starting from under four kilograms per square metre, and designed for aerial and night shows. They start from an altitude of eight metres and reach up to three hundred metres; a Guinness World Record.
+
+[c-cyberpunk.mp3]
+AR (15.34s): فيلم سايبربنك شاشة LED بنقاط متباعدة، مخصّصة لواجهات الأبراج ومعالم المدن. خفيف، وشفافيته بتوصل لثلاثة وتسعين بالمية، ومتوفّر من P25 لحد P166.
+EN (15.41s): Cyberpunk film is a wide-pitch LED film for skyscraper facades and city landmarks. It's lightweight, with transparency of up to ninety-three percent, and available from P25 to P166.
+
+[c-special.mp3]
+AR (14.06s): عنّا كمان منتجات خاصة: فيلم AR للعرض بالإسقاط والواقع المعزّز، فيلم LED بيولّد طاقته لحاله، فيلم LED معلّق بتحكّم سحابي، وزجاج مفرّغ بعزل حراري وصوتي عالي.
+EN (15.44s): We also have special products: AR projection film for augmented reality, self-powered LED film, hanging LED film with cloud control, and vacuum glass with high thermal and acoustic insulation.
+
+[c-mls.mp3]
+AR (15.5s): شاشات MLS هي شاشات الكابينات التقليدية: للداخل بدقة عالية جداً لقاعات الاجتماعات والمعارض، وللخارج بحماية IP65، وموديلات محمولة للفعاليات والتأجير، وبوسترات إعلانية واقفة.
+EN (17.06s): MLS displays are our classic LED cabinets: fine-pitch indoor models for meeting rooms and showrooms, outdoor models with IP65 protection, portable rental-series models for events, and floor-standing LED posters.
+
+[u-glass.mp3]
+AR (12.58s): لواجهة محل زجاجية بنصحك بـ LED فيلم الشفاف: بينلصق على الزجاج وبيعرض إعلاناتك، والناس بتضل شايفة جوّا المحل. وللمولات، الميديا جلاس خيار فخم.
+EN (13.36s): For a glass storefront, I'd recommend transparent LED film: it sticks to the glass and shows your adverts, while people can still see inside. And for malls, Media Glass is a premium choice.
+
+[u-outdoor.mp3]
+AR (13.47s): لواجهات المباني والأبراج عنّا فيلم سايبربنك، والميديا جلاس Skyscraper. ولشاشة إعلانية خارجية ثابتة، شاشات MLS الخارجية بحماية IP65.
+EN (14.72s): For building and tower facades, we offer Cyberpunk film and Media Glass Skyscraper. And for a fixed outdoor advertising screen, MLS outdoor cabinets with IP65 protection.
+
+[u-indoor.mp3]
+AR (9.35s): لقاعات الاجتماعات والمعارض والاستقبال بنصحك بشاشات MLS الداخلية، دقتها عالية جداً، والصورة واضحة حتى من قريب.
+EN (11.57s): For meeting rooms, showrooms and reception areas, I'd recommend MLS indoor displays; their fine pixel pitch keeps the picture sharp, even up close.
+
+[u-privacy.mp3]
+AR (14.2s): للخصوصية بالمكاتب والعيادات والفنادق، الفيلم الذكي أو الزجاج الذكي هو الحل: بكبسة زر الزجاج بيصير معتم، وبكبسة ثانية بيرجع شفاف. وعنّا قواطع وأبواب ذكية جاهزة.
+EN (16.81s): For privacy in offices, clinics and hotels, smart film or switchable glass is the answer: one touch and the glass turns frosted; another, and it's clear again. We also offer ready-made smart partitions and doors.
+
+[u-car.mp3]
+AR (10.44s): للسيارات عنّا Auto Smart Film، فيلم ذكي مخصّص للسيارات، بيتحمّل حرارة لحد خمسة وتسعين درجة، وعمره من عشر لخمسطعشر سنة.
+EN (13.04s): For vehicles, we offer Auto Smart Film, a smart film made for cars that withstands temperatures of up to ninety-five degrees Celsius, with a lifespan of ten to fifteen years.
+
+[u-event.mp3]
+AR (11.86s): للفعاليات والحفلات عنّا شاشات MLS المحمولة، خفيفة وسريعة التركيب. وإذا بدك عرض بيخطف الأنظار بالسما، الشاشات الطائرة هي الخيار.
+EN (14.76s): For events and shows, we have MLS portable rental-series displays that are light and quick to set up. And if you'd like a show-stopping display in the sky, flying displays are the answer.
+
+[u-home.mp3]
+AR (11.54s): للبيت، الفيلم الذكي والشبابيك والأبواب الذكية بتعطيك خصوصية بكبسة زر من غير برادي، وبتحجب تسعة وتسعين بالمية من الأشعة فوق البنفسجية.
+EN (13.13s): For the home, smart film and smart windows and doors give you privacy at the touch of a button, with no need for curtains, while blocking ninety-nine percent of ultraviolet rays.
+
+===== Product explanations (Celine inside the product card) / شرح المنتجات داخل بطاقة المنتج =====
+
+[p-01.mp3]
+AR (33.52s): هاد EcoPrivacy 096، أعلى شفافية بسلسلة Eco الاقتصادية. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 96 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. متوفّر برولات بعرض 1200 و1500 و1800 ملم. ضمانه سنتين، وعمره التشغيلي 100 ألف ساعة. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (34.80s): This is EcoPrivacy 096, the highest transparency in our economical Eco series. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 96 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. It comes in roll widths of 1200, 1500 and 1800 millimetres. It carries a two-year warranty and a service life of 100,000 hours. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-02.mp3]
+AR (33.16s): هاد EcoPrivacy 088، الفيلم الذكي القياسي الاقتصادي. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 88 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. وعرض الرول بيوصل لـ 2200 ملم. ضمانه سنتين، وعمره التشغيلي 100 ألف ساعة. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (30.08s): This is EcoPrivacy 088, our standard economy smart film. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 88 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. Roll widths go up to 2200 millimetres. It carries a two-year warranty and a service life of 100,000 hours. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-03.mp3]
+AR (31.88s): هاد EcoPrivacy 085، الخيار الأقل تكلفة بسلسلة Eco. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 85 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. وعرض الرول بيوصل لـ 2300 ملم. ضمانه سنتين، وعمره التشغيلي 100 ألف ساعة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (30.64s): This is EcoPrivacy 085, the most economical option in the Eco series. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 85 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. Roll widths go up to 2300 millimetres. It carries a two-year warranty and a service life of 100,000 hours. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-04.mp3]
+AR (36.72s): هاد FILMBASE 091، الفئة الفاخرة من أفلام FILMBASE الذكية. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 92 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. متوفّر برولات بعرض 1200 و1500 و1800 ملم. ضمانه 10 سنين، وعمره التشغيلي 100 ألف ساعة. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (34.76s): This is FILMBASE 091, the premium grade of FILMBASE smart films. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 92 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. It comes in roll widths of 1200, 1500 and 1800 millimetres. It carries a ten-year warranty and a service life of 100,000 hours. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-05.mp3]
+AR (33.12s): هاد FILMBASE 088، فيلم ذكي من السلسلة الفاخرة. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 88 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. وعرض الرول بيوصل لـ 2200 ملم. ضمانه 10 سنين، وعمره التشغيلي 100 ألف ساعة. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (33.32s): This is FILMBASE 088, a smart film from the premium series. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 88 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. Roll widths go up to 2200 millimetres. It carries a ten-year warranty and a service life of 100,000 hours. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-06.mp3]
+AR (34.00s): هاد FILMBASE 085، فيلم ذكي من السلسلة الفاخرة. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 85 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. وعرض الرول بيوصل لـ 2300 ملم. ضمانه 10 سنين، وعمره التشغيلي 100 ألف ساعة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (32.08s): This is FILMBASE 085, a smart film from the premium series. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 85 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. Roll widths go up to 2300 millimetres. It carries a ten-year warranty and a service life of 100,000 hours. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-07.mp3]
+AR (34.84s): هاد Warrior، الفيلم الذكي المقاوم للحرارة. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 83.5 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. وبيتحمّل حرارة لحد 105 درجات مئوية، فهو مثالي للواجهات الجنوبية والبيوت الزجاجية. ضمانه 10 سنين، وعمره التشغيلي 100 ألف ساعة. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (36.28s): This is Warrior, our heat-resistant smart film. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 83.5 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. It withstands heat of up to 105 degrees Celsius, making it ideal for sun-facing facades and glasshouses. It carries a ten-year warranty and a service life of 100,000 hours. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-08.mp3]
+AR (26.44s): هاد Reverse بتقنية PNLC، ومنطقه معكوس: شفاف والكهربا مقطوعة، ومعتم لما تشغّله. نفاذيته 90 بالمية، وبيحجب 85 بالمية من الأشعة فوق البنفسجية، واستهلاكه من 4 لـ 6 واط للمتر المربع. ضمانه 10 سنين، ومتوفّر برولات بعرض 1200 و1400 ملم. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (27.80s): This is Reverse, built on PNLC technology, and it works the other way round: clear when the power is off, and frosted when switched on. Its transmittance is 90 percent, it blocks 85 percent of ultraviolet rays, and it uses 4 to 6 watts per square metre. It carries a ten-year warranty and comes in roll widths of 1200 and 1400 millimetres. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-09.mp3]
+AR (34.16s): هاد Limited Edition، فيلم ذكي محفور عليه شعارات ونقوش وتدرّجات. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 88 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. وبيتفصّل حسب الطلب بعرض لحد 1500 ملم. ضمانه 10 سنين، وعمره التشغيلي 100 ألف ساعة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (36.88s): This is Limited Edition, a smart film etched with logos, patterns and gradients. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 88 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. It's made to order in widths of up to 1500 millimetres. It carries a ten-year warranty and a service life of 100,000 hours. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-10.mp3]
+AR (34.84s): هاد Hard-Coating، فيلم ذكي بطبقة سطحية مقاومة للخدش. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 85 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. وعرض الرول من 1000 لـ 2090 ملم. ضمانه 10 سنين، وعمره التشغيلي 100 ألف ساعة. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (31.08s): This is Hard-Coating, a smart film with a scratch-resistant surface. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 85 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. Roll widths run from 1000 to 2090 millimetres. It carries a ten-year warranty and a service life of 100,000 hours. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-11.mp3]
+AR (34.24s): هاد Colorful، الفيلم الذكي الملوّن. فيلم ذكي بيتحوّل من معتم لشفاف بكبسة زر، وبيتركّب على الزجاج الموجود عندك. نفاذيته 85 بالمية وهو شغّال، وبيحجب 99 بالمية من الأشعة فوق البنفسجية، واستهلاكه ما بيزيد عن 5 واط للمتر المربع. ومتوفّر بالرمادي والأسود والأزرق والأخضر والبرتقالي والأحمر. ضمانه 10 سنين، وعمره التشغيلي 100 ألف ساعة. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (31.32s): This is Colorful, our coloured smart film. It switches from frosted to clear at the touch of a button, and is applied to your existing glass. Its transmittance is 85 percent when on, it blocks 99 percent of ultraviolet rays, and it uses no more than 5 watts per square metre. It comes in grey, black, blue, green, orange and red. It carries a ten-year warranty and a service life of 100,000 hours. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-12.mp3]
+AR (27.96s): هاد Auto Smart Film، فيلم ذكي مخصّص للسيارات، بيتحوّل من معتم لشفاف بكبسة زر. بيتحمّل حرارة لحد 95 درجة مئوية، وسماكته 0.13 ملم بس، وبيحجب 99 بالمية من الأشعة فوق البنفسجية. ضمانه 10 سنين، وعمره من 10 لـ 15 سنة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (27.28s): This is Auto Smart Film, a smart film made for cars that switches from frosted to clear at the touch of a button. It withstands temperatures of up to 95 degrees Celsius, is only 0.13 millimetres thick, and blocks 99 percent of ultraviolet rays. It carries a ten-year warranty, with a lifespan of 10 to 15 years. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-13.mp3]
+AR (37.84s): هاد Switchable Glass 0404، زجاج ذكي بسماكة 4 زائد 4 ملم. بيجيك لوح جاهز والفيلم الذكي مدموج جوّاته، وهاد أنسب للمشاريع الجديدة. أقصى مقاس للّوح 1800 بـ 2400 ملم، ونفاذيته مع فيلم 091 بتوصل 83 بالمية وهو شغّال. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (34.20s): This is Switchable Glass 0404, switchable glass in a 4 plus 4 millimetre build. It arrives as a finished panel with the smart film laminated inside, which suits new projects best. The largest panel is 1800 by 2400 millimetres, and with 091 film its transmittance reaches 83 percent when on. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-14.mp3]
+AR (36.12s): هاد Switchable Glass 0505، زجاج ذكي بسماكة 5 زائد 5 ملم. بيجيك لوح جاهز والفيلم الذكي مدموج جوّاته، وهاد أنسب للمشاريع الجديدة. أقصى مقاس للّوح 1800 بـ 2400 ملم، ونفاذيته مع فيلم 091 بتوصل 84 بالمية وهو شغّال. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (32.56s): This is Switchable Glass 0505, switchable glass in a 5 plus 5 millimetre build. It arrives as a finished panel with the smart film laminated inside, which suits new projects best. The largest panel is 1800 by 2400 millimetres, and with 091 film its transmittance reaches 84 percent when on. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-15.mp3]
+AR (38.44s): هاد Switchable Glass 0808، زجاج ذكي بسماكة 8 زائد 8 ملم للمساحات الكبيرة. بيجيك لوح جاهز والفيلم الذكي مدموج جوّاته، وهاد أنسب للمشاريع الجديدة. أقصى مقاس للّوح 2000 بـ 4000 ملم، ونفاذيته مع فيلم 091 بتوصل 82 بالمية وهو شغّال. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (33.16s): This is Switchable Glass 0808, switchable glass in an 8 plus 8 millimetre build for large spans. It arrives as a finished panel with the smart film laminated inside, which suits new projects best. The largest panel is 2000 by 4000 millimetres, and with 091 film its transmittance reaches 82 percent when on. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-16.mp3]
+AR (37.16s): هاد Switchable Glass 0404 Plus، نسخة Plus بنفاذية أعلى، بسماكة 4 زائد 4 ملم. بيجيك لوح جاهز والفيلم الذكي مدموج جوّاته، وهاد أنسب للمشاريع الجديدة. أقصى مقاس للّوح 1800 بـ 2400 ملم، ونفاذيته مع فيلم 091 بتوصل 87 بالمية وهو شغّال. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (36.12s): This is Switchable Glass 0404 Plus, the Plus version with higher transmittance, in a 4 plus 4 millimetre build. It arrives as a finished panel with the smart film laminated inside, which suits new projects best. The largest panel is 1800 by 2400 millimetres, and with 091 film its transmittance reaches 87 percent when on. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-17.mp3]
+AR (37.68s): هاد Switchable Glass 0808 Plus، نسخة Plus بنفاذية أعلى، بسماكة 8 زائد 8 ملم. بيجيك لوح جاهز والفيلم الذكي مدموج جوّاته، وهاد أنسب للمشاريع الجديدة. أقصى مقاس للّوح 2000 بـ 4000 ملم، ونفاذيته مع فيلم 091 بتوصل 84 بالمية وهو شغّال. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (36.36s): This is Switchable Glass 0808 Plus, the Plus version with higher transmittance, in an 8 plus 8 millimetre build. It arrives as a finished panel with the smart film laminated inside, which suits new projects best. The largest panel is 2000 by 4000 millimetres, and with 091 film its transmittance reaches 84 percent when on. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-18.mp3]
+AR (36.80s): هاد Smart Facade Glass، زجاج ذكي مخصّص لواجهات المباني. بيجيك لوح جاهز والفيلم الذكي مدموج جوّاته، وهاد أنسب للمشاريع الجديدة. أقصى مقاس للّوح 1800 بـ 3600 ملم، ونفاذيته مع فيلم 091 بتوصل 77 بالمية وهو شغّال. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (32.00s): This is Smart Facade Glass, switchable glass made for building facades. It arrives as a finished panel with the smart film laminated inside, which suits new projects best. The largest panel is 1800 by 3600 millimetres, and with 091 film its transmittance reaches 77 percent when on. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-19.mp3]
+AR (29.92s): هاد Art Glass، زجاج فني ملوّن، والفيلم الذكي 087 مدموج جوّاته. متوفّر بالرمادي والأسود والأزرق والأخضر والبرتقالي والأحمر، وبكبسة زر بيتحوّل من معتم لشفاف. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (25.68s): This is Art Glass, coloured art glass with 087 smart film laminated inside. It comes in grey, black, blue, green, orange and red, and switches from frosted to clear at the touch of a button. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-20.mp3]
+AR (30.80s): هاد Limited Edition Glass، زجاج ذكي بإصدار خاص، والفيلم 087 مدموج جوّاته. بكبسة زر بيتحوّل من معتم لشفاف، وضبابيته وهو مطفي 94 بالمية لخصوصية كاملة. وبيحجب أكثر من 99 بالمية من الأشعة فوق البنفسجية، وأكثر من 86 بالمية من الأشعة تحت الحمراء، واستهلاكه 5 واط للمتر المربع. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (28.08s): This is Limited Edition Glass, a special-edition switchable glass with 087 film laminated inside. It switches from frosted to clear at the touch of a button, with 94 percent haze when off for full privacy. It blocks over 99 percent of ultraviolet and over 86 percent of infrared, using 5 watts per square metre. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-21.mp3]
+AR (23.60s): هاد باب الطيّ الذكي، وفيلم الخصوصية PDLC مدموج فيه: بكبسة زر الزجاج بيصير معتم أو شفاف. إطاره 73 ملم، وارتفاعه بيوصل 3.5 متر، وعرض الضلفة المتحركة من متر وطالع. وبيتفصّل حسب مقاساتك. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (23.76s): This is the smart Folding Door, with PDLC privacy film built in: one touch and the glass turns frosted or clear. Its frame is 73 millimetres, it reaches up to 3.5 metres in height, and each moving sash is at least one metre wide. It's made to your measurements. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-22.mp3]
+AR (21.16s): هاد باب السحّاب الذكي بإطار نحيف جداً، وفيلم الخصوصية مدموج فيه. متوفّر بمسار واحد أو مسارين أو ثلاثة، وارتفاع الضلفة من 2800 ملم وعرضها من 1500 ملم وطالع. وبيتفصّل حسب مقاساتك. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (19.60s): This is the smart Sliding Door, with an ultra-slim frame and privacy film built in. It's available with one, two or three tracks, with sashes from 2800 millimetres high and 1500 millimetres wide. It's made to your measurements. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-23.mp3]
+AR (17.96s): هاد قاطع الخصوصية الذكي، مخصّص للمكاتب والمساحات. فيلم PDLC مدموج فيه: بكبسة زر الزجاج بيصير معتم، وبكبسة ثانية بيرجع شفاف. وبيتفصّل حسب مقاساتك. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (19.52s): This is the smart Privacy Partition, made for offices and open spaces. It has PDLC film built in: one touch and the glass turns frosted; another, and it's clear again. It's made to your measurements. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-24.mp3]
+AR (20.32s): هاي النافذة الذكية مع منخل مدموج، وفيها فيلم الخصوصية PDLC. بتعطيك خصوصية بكبسة زر من غير برادي، وسماكة جدار الألمنيوم فيها 1.8 ملم. وبتتفصّل حسب مقاساتك. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (20.96s): This is the smart window with a built-in insect screen and PDLC privacy film. It gives you privacy at the touch of a button, with no need for curtains, and its aluminium wall is 1.8 millimetres thick. It's made to your measurements. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-25.mp3]
+AR (16.64s): هاي نافذة الضلفة الذكية بفيلم الخصوصية PDLC. بكبسة زر الزجاج بيصير معتم أو شفاف، وبتعطيك خصوصية من غير برادي. وبتتفصّل حسب مقاساتك. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (17.16s): This is the smart Casement Window with PDLC privacy film. One touch and the glass turns frosted or clear, giving you privacy with no need for curtains. It's made to your measurements. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-26.mp3]
+AR (31.80s): هاد LED Film Invisible P4، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 4 ملم، وشفافيته الفيزيائية 50.02 بالمية، وأقصى سطوع إله 5000 nits. هالموديل صورته أدقّ، وبيناسب المشاهدة من قريب. وعمره 100 ألف ساعة. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (30.60s): This is LED Film Invisible P4, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 4 millimetres, its physical transparency is 50.02 percent, and its maximum brightness is 5000 nits. This model gives a sharper image, suited to close viewing. Its lifespan is 100,000 hours. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-27.mp3]
+AR (30.04s): هاد LED Film Invisible P5، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 5 ملم، وشفافيته الفيزيائية 56.27 بالمية، وأقصى سطوع إله 5000 nits. هالموديل صورته أدقّ، وبيناسب المشاهدة من قريب. وعمره 100 ألف ساعة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (32.72s): This is LED Film Invisible P5, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 5 millimetres, its physical transparency is 56.27 percent, and its maximum brightness is 5000 nits. This model gives a sharper image, suited to close viewing. Its lifespan is 100,000 hours. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-28.mp3]
+AR (30.04s): هاد LED Film Invisible P6، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 6 ملم، وشفافيته الفيزيائية 64.08 بالمية، وأقصى سطوع إله 5000 nits. هالموديل صورته أدقّ، وبيناسب المشاهدة من قريب. وعمره 100 ألف ساعة. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (31.28s): This is LED Film Invisible P6, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 6 millimetres, its physical transparency is 64.08 percent, and its maximum brightness is 5000 nits. This model gives a sharper image, suited to close viewing. Its lifespan is 100,000 hours. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-29.mp3]
+AR (29.84s): هاد LED Film Invisible P8، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 8 ملم، وشفافيته الفيزيائية 73.54 بالمية، وأقصى سطوع إله 5000 nits. هالموديل صورته أدقّ، وبيناسب المشاهدة من قريب. وعمره 100 ألف ساعة. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (32.60s): This is LED Film Invisible P8, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 8 millimetres, its physical transparency is 73.54 percent, and its maximum brightness is 5000 nits. This model gives a sharper image, suited to close viewing. Its lifespan is 100,000 hours. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-30.mp3]
+AR (30.28s): هاد LED Film Invisible P10، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 10 ملم، وشفافيته الفيزيائية 79.06 بالمية، وأقصى سطوع إله 5000 nits. هالموديل بيوازن بين دقة الصورة والشفافية. وعمره 100 ألف ساعة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (32.28s): This is LED Film Invisible P10, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 10 millimetres, its physical transparency is 79.06 percent, and its maximum brightness is 5000 nits. This model balances image sharpness with transparency. Its lifespan is 100,000 hours. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-31.mp3]
+AR (29.68s): هاد LED Film Invisible P15، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 15 ملم، وشفافيته الفيزيائية 86.25 بالمية، وأقصى سطوع إله 5000 nits. هالموديل بيوازن بين دقة الصورة والشفافية. وعمره 100 ألف ساعة. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (30.96s): This is LED Film Invisible P15, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 15 millimetres, its physical transparency is 86.25 percent, and its maximum brightness is 5000 nits. This model balances image sharpness with transparency. Its lifespan is 100,000 hours. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-32.mp3]
+AR (28.28s): هاد LED Film Invisible P20، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 20 ملم، وشفافيته الفيزيائية 89.76 بالمية، وأقصى سطوع إله 4500 nits. هالموديل بيوازن بين دقة الصورة والشفافية. وعمره 100 ألف ساعة. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (28.88s): This is LED Film Invisible P20, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 20 millimetres, its physical transparency is 89.76 percent, and its maximum brightness is 4500 nits. This model balances image sharpness with transparency. Its lifespan is 100,000 hours. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-33.mp3]
+AR (31.88s): هاد LED Film Invisible P30، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 30 ملم، وشفافيته الفيزيائية 93.23 بالمية، وأقصى سطوع إله 2000 nits. هالموديل شفافيته أعلى، وبيناسب المشاهدة من بعيد. وعمره 100 ألف ساعة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (33.56s): This is LED Film Invisible P30, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 30 millimetres, its physical transparency is 93.23 percent, and its maximum brightness is 2000 nits. This model offers higher transparency, suited to viewing from a distance. Its lifespan is 100,000 hours. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-34.mp3]
+AR (29.00s): هاد LED Film Invisible P40، شاشة LED شفافة ورقيقة جداً، بتنلصق أو بتتعلّق على الزجاج، وبتعرض محتواك من غير ما تحجب الرؤية. المسافة بين البكسلات 40 ملم، وشفافيته الفيزيائية 95.05 بالمية، وأقصى سطوع إله 1200 nits. هالموديل شفافيته أعلى، وبيناسب المشاهدة من بعيد. وعمره 100 ألف ساعة. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (33.40s): This is LED Film Invisible P40, an ultra-thin transparent LED display that sticks or hangs on glass, showing your content without blocking the view. Its pixel pitch is 40 millimetres, its physical transparency is 95.05 percent, and its maximum brightness is 1200 nits. This model offers higher transparency, suited to viewing from a distance. Its lifespan is 100,000 hours. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-35.mp3]
+AR (24.00s): هاد Media Glass Luxurious، شاشة LED مدموجة جوّا الزجاج نفسه، مخصّصة للمولات والمحلات. متوفّر من P4 لحد P15، بشفافية من 50 لـ 86 بالمية، وسطوع بيوصل 5000 nits. زاوية الرؤية 160 درجة، وعمره 100 ألف ساعة. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (26.40s): This is Media Glass Luxurious, an LED display embedded inside the glass itself, designed for malls and retail. It's available from P4 to P15, with transparency from 50 to 86 percent and brightness of up to 5000 nits. Its viewing angle is 160 degrees, with a lifespan of 100,000 hours. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-36.mp3]
+AR (27.64s): هاد Media Glass Skyscraper، شاشة LED مدموجة جوّا الزجاج، مخصّصة للأبراج وواجهات الستائر الزجاجية. متوفّر بموديلات P20 و P30 و P40، بشفافية بتوصل 95 بالمية، وسطوع لحد 4500 nits. زاوية الرؤية 160 درجة، وعمره 100 ألف ساعة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (28.60s): This is Media Glass Skyscraper, an LED display embedded inside the glass, made for high-rise facades and glass curtain walls. It's available in P20, P30 and P40 models, with transparency of up to 95 percent and brightness of up to 4500 nits. Its viewing angle is 160 degrees, with a lifespan of 100,000 hours. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-37.mp3]
+AR (29.08s): هاد LED Film-F موديل P6-F، فيلم LED مرن معمول للزجاج المنحني، وبتقدر تقصّه وتوصّله بأي شكل بدك إياه. المسافة بين البكسلات 6 ملم، وشفافيته الفيزيائية 47.25 بالمية، وأقصى سطوع إله 3000 nits. وارتفاع الوحدة بيوصل 4 متار، وسماكتها 2.5 ملم بس. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (31.00s): This is LED Film-F, model P6-F, a flexible LED film made for curved glass that can be cut and joined into any shape you wish. Its pixel pitch is 6 millimetres, its physical transparency is 47.25 percent, and its maximum brightness is 3000 nits. Each module reaches up to 4 metres in height and is only 2.5 millimetres thick. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-38.mp3]
+AR (29.32s): هاد LED Film-F موديل P8-F، فيلم LED مرن معمول للزجاج المنحني، وبتقدر تقصّه وتوصّله بأي شكل بدك إياه. المسافة بين البكسلات 8 ملم، وشفافيته الفيزيائية 50.51 بالمية، وأقصى سطوع إله 2500 nits. وارتفاع الوحدة بيوصل 4 متار، وسماكتها 2.5 ملم بس. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (29.48s): This is LED Film-F, model P8-F, a flexible LED film made for curved glass that can be cut and joined into any shape you wish. Its pixel pitch is 8 millimetres, its physical transparency is 50.51 percent, and its maximum brightness is 2500 nits. Each module reaches up to 4 metres in height and is only 2.5 millimetres thick. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-39.mp3]
+AR (31.36s): هاد LED Film-F موديل P10-F، فيلم LED مرن معمول للزجاج المنحني، وبتقدر تقصّه وتوصّله بأي شكل بدك إياه. المسافة بين البكسلات 10 ملم، وشفافيته الفيزيائية 53.74 بالمية، وأقصى سطوع إله 2000 nits. وارتفاع الوحدة بيوصل 4 متار، وسماكتها 2.5 ملم بس. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (29.56s): This is LED Film-F, model P10-F, a flexible LED film made for curved glass that can be cut and joined into any shape you wish. Its pixel pitch is 10 millimetres, its physical transparency is 53.74 percent, and its maximum brightness is 2000 nits. Each module reaches up to 4 metres in height and is only 2.5 millimetres thick. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-40.mp3]
+AR (30.60s): هاد LED Film-F موديل P15-F، فيلم LED مرن معمول للزجاج المنحني، وبتقدر تقصّه وتوصّله بأي شكل بدك إياه. المسافة بين البكسلات 15.62 ملم، وشفافيته الفيزيائية 54.78 بالمية، وأقصى سطوع إله 1500 nits. وارتفاع الوحدة بيوصل 4 متار، وسماكتها 2.5 ملم بس. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (30.44s): This is LED Film-F, model P15-F, a flexible LED film made for curved glass that can be cut and joined into any shape you wish. Its pixel pitch is 15.62 millimetres, its physical transparency is 54.78 percent, and its maximum brightness is 1500 nits. Each module reaches up to 4 metres in height and is only 2.5 millimetres thick. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-41.mp3]
+AR (31.92s): هاد LED Film-F موديل P20-F، فيلم LED مرن معمول للزجاج المنحني، وبتقدر تقصّه وتوصّله بأي شكل بدك إياه. المسافة بين البكسلات 20.83 ملم، وشفافيته الفيزيائية 73.60 بالمية، وأقصى سطوع إله 1000 nits. وارتفاع الوحدة بيوصل 4 متار، وسماكتها 2.5 ملم بس. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (31.24s): This is LED Film-F, model P20-F, a flexible LED film made for curved glass that can be cut and joined into any shape you wish. Its pixel pitch is 20.83 millimetres, its physical transparency is 73.60 percent, and its maximum brightness is 1000 nits. Each module reaches up to 4 metres in height and is only 2.5 millimetres thick. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-42.mp3]
+AR (34.00s): هاي Flying Display موديل FD-8-P15، شاشة طائرة خفيفة جداً، مخصّصة للعروض الجوية والليلية، وبتوصل لارتفاع 8 متر. وزنها 5.23 كيلو للمتر المربع بس، والمسافة بين البكسلات 15.6 ملم، وسطوعها 1500 nits. بتشتغل على بطاريات، ومتوسط استهلاكها 50 واط للمتر المربع. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (31.88s): This is Flying Display, model FD-8-P15, an ultra-light display designed for aerial and night shows, reaching an altitude of up to 8 metres. It weighs only 5.23 kilograms per square metre, with a pixel pitch of 15.6 millimetres and a brightness of 1500 nits. It runs on battery packs, with an average power draw of 50 watts per square metre. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-43.mp3]
+AR (30.92s): هاي Flying Display موديل FD-50-P30، شاشة طائرة خفيفة جداً، مخصّصة للعروض الجوية والليلية، وبتوصل لارتفاع 50 متر. وزنها 3.73 كيلو للمتر المربع بس، والمسافة بين البكسلات 30 ملم، وسطوعها 450 nits. بتشتغل على بطاريات، ومتوسط استهلاكها 20 واط للمتر المربع. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (29.64s): This is Flying Display, model FD-50-P30, an ultra-light display designed for aerial and night shows, reaching an altitude of up to 50 metres. It weighs only 3.73 kilograms per square metre, with a pixel pitch of 30 millimetres and a brightness of 450 nits. It runs on battery packs, with an average power draw of 20 watts per square metre. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-44.mp3]
+AR (29.08s): هاي Flying Display موديل FD-50-P40، شاشة طائرة خفيفة جداً، مخصّصة للعروض الجوية والليلية، وبتوصل لارتفاع 50 متر. وزنها 3.75 كيلو للمتر المربع بس، والمسافة بين البكسلات 40 ملم، وسطوعها 350 nits. بتشتغل على بطاريات، ومتوسط استهلاكها 20 واط للمتر المربع. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (28.72s): This is Flying Display, model FD-50-P40, an ultra-light display designed for aerial and night shows, reaching an altitude of up to 50 metres. It weighs only 3.75 kilograms per square metre, with a pixel pitch of 40 millimetres and a brightness of 350 nits. It runs on battery packs, with an average power draw of 20 watts per square metre. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-45.mp3]
+AR (32.28s): هاي Flying Display موديل FD-75-P30، شاشة طائرة خفيفة جداً، مخصّصة للعروض الجوية والليلية، وبتوصل لارتفاع 75 متر. وزنها 3.73 كيلو للمتر المربع بس، والمسافة بين البكسلات 30 ملم، وسطوعها 450 nits. بتشتغل على بطاريات، ومتوسط استهلاكها 20 واط للمتر المربع. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (30.16s): This is Flying Display, model FD-75-P30, an ultra-light display designed for aerial and night shows, reaching an altitude of up to 75 metres. It weighs only 3.73 kilograms per square metre, with a pixel pitch of 30 millimetres and a brightness of 450 nits. It runs on battery packs, with an average power draw of 20 watts per square metre. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-46.mp3]
+AR (31.96s): هاي Flying Display موديل FD-75-P40، شاشة طائرة خفيفة جداً، مخصّصة للعروض الجوية والليلية، وبتوصل لارتفاع 75 متر. وزنها 3.75 كيلو للمتر المربع بس، والمسافة بين البكسلات 40 ملم، وسطوعها 350 nits. بتشتغل على بطاريات، ومتوسط استهلاكها 20 واط للمتر المربع. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (28.12s): This is Flying Display, model FD-75-P40, an ultra-light display designed for aerial and night shows, reaching an altitude of up to 75 metres. It weighs only 3.75 kilograms per square metre, with a pixel pitch of 40 millimetres and a brightness of 350 nits. It runs on battery packs, with an average power draw of 20 watts per square metre. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-47.mp3]
+AR (29.04s): هاي Flying Display موديل FD-150-P40، شاشة طائرة خفيفة جداً، مخصّصة للعروض الجوية والليلية، وبتوصل لارتفاع 150 متر. وزنها 3.75 كيلو للمتر المربع بس، والمسافة بين البكسلات 40 ملم، وسطوعها 350 nits. بتشتغل على بطاريات، ومتوسط استهلاكها 20 واط للمتر المربع. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (30.08s): This is Flying Display, model FD-150-P40, an ultra-light display designed for aerial and night shows, reaching an altitude of up to 150 metres. It weighs only 3.75 kilograms per square metre, with a pixel pitch of 40 millimetres and a brightness of 350 nits. It runs on battery packs, with an average power draw of 20 watts per square metre. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-48.mp3]
+AR (33.76s): هاي Flying Display موديل FD-300-P40، شاشة طائرة خفيفة جداً، مخصّصة للعروض الجوية والليلية، وبتوصل لارتفاع 300 متر، وهاد رقم قياسي بموسوعة جينيس. وزنها 3.75 كيلو للمتر المربع بس، والمسافة بين البكسلات 40 ملم، وسطوعها 350 nits. بتشتغل على بطاريات، ومتوسط استهلاكها 20 واط للمتر المربع. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (32.52s): This is Flying Display, model FD-300-P40, an ultra-light display designed for aerial and night shows, reaching an altitude of up to 300 metres; a Guinness World Record. It weighs only 3.75 kilograms per square metre, with a pixel pitch of 40 millimetres and a brightness of 350 nits. It runs on battery packs, with an average power draw of 20 watts per square metre. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-49.mp3]
+AR (27.24s): هاد Cyberpunk Film P25، فيلم LED بنقاط متباعدة، مخصّص لواجهات الأبراج ومعالم المدن. المسافة بين البكسلات 25 ملم، وشفافيته 69.0 بالمية، ووزنه 780 غرام للمتر المربع بس. واستهلاكه قليل، أقصاه 80 واط للمتر المربع، وسطوعه 700 nits. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (26.96s): This is Cyberpunk Film P25, a wide-pitch LED film for skyscraper facades and city landmarks. Its pixel pitch is 25 millimetres, its transparency is 69.0 percent, and it weighs only 780 grams per square metre. It draws very little power, at most 80 watts per square metre, with a brightness of 700 nits. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-50.mp3]
+AR (27.24s): هاد Cyberpunk Film P40، فيلم LED بنقاط متباعدة، مخصّص لواجهات الأبراج ومعالم المدن. المسافة بين البكسلات 40 ملم، وشفافيته 73.9 بالمية، ووزنه 730 غرام للمتر المربع بس. واستهلاكه قليل، أقصاه 60 واط للمتر المربع. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (24.72s): This is Cyberpunk Film P40, a wide-pitch LED film for skyscraper facades and city landmarks. Its pixel pitch is 40 millimetres, its transparency is 73.9 percent, and it weighs only 730 grams per square metre. It draws very little power, at most 60 watts per square metre. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-51.mp3]
+AR (25.84s): هاد Cyberpunk Film P60، فيلم LED بنقاط متباعدة، مخصّص لواجهات الأبراج ومعالم المدن. المسافة بين البكسلات 60 ملم، وشفافيته 82.3 بالمية، ووزنه 500 غرام للمتر المربع بس. واستهلاكه قليل، أقصاه 30 واط للمتر المربع. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (24.96s): This is Cyberpunk Film P60, a wide-pitch LED film for skyscraper facades and city landmarks. Its pixel pitch is 60 millimetres, its transparency is 82.3 percent, and it weighs only 500 grams per square metre. It draws very little power, at most 30 watts per square metre. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-52.mp3]
+AR (27.12s): هاد Cyberpunk Film P80، فيلم LED بنقاط متباعدة، مخصّص لواجهات الأبراج ومعالم المدن. المسافة بين البكسلات 80 ملم، وشفافيته 86.59 بالمية، ووزنه 380 غرام للمتر المربع بس. واستهلاكه قليل، أقصاه 25 واط للمتر المربع. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (25.72s): This is Cyberpunk Film P80, a wide-pitch LED film for skyscraper facades and city landmarks. Its pixel pitch is 80 millimetres, its transparency is 86.59 percent, and it weighs only 380 grams per square metre. It draws very little power, at most 25 watts per square metre. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-53.mp3]
+AR (30.00s): هاد Cyberpunk Film P120، فيلم LED بنقاط متباعدة، مخصّص لواجهات الأبراج ومعالم المدن. المسافة بين البكسلات 120 ملم، وشفافيته 90.98 بالمية، ووزنه 250 غرام للمتر المربع بس. واستهلاكه قليل، أقصاه 20 واط للمتر المربع. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (25.92s): This is Cyberpunk Film P120, a wide-pitch LED film for skyscraper facades and city landmarks. Its pixel pitch is 120 millimetres, its transparency is 90.98 percent, and it weighs only 250 grams per square metre. It draws very little power, at most 20 watts per square metre. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-54.mp3]
+AR (27.84s): هاد Cyberpunk Film P166، فيلم LED بنقاط متباعدة، مخصّص لواجهات الأبراج ومعالم المدن. المسافة بين البكسلات 166 ملم، وشفافيته 93.45 بالمية، ووزنه 180 غرام للمتر المربع بس. واستهلاكه قليل، أقصاه 20 واط للمتر المربع. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (27.36s): This is Cyberpunk Film P166, a wide-pitch LED film for skyscraper facades and city landmarks. Its pixel pitch is 166 millimetres, its transparency is 93.45 percent, and it weighs only 180 grams per square metre. It draws very little power, at most 20 watts per square metre. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-55.mp3]
+AR (25.80s): هاد UTD AR Film، فيلم عرض بالإسقاط للواقع المعزّز: شاشة رفع مرنة، وعرض AR بالعين المجرّدة، وجدار صور شفاف. سماكته 0.2 ملم وعرضه 1320 ملم، وبيعرض بدقة لحد 8K، وبزاوية رؤية 170 درجة. وبيشتغل مع بروجكتور. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (26.16s): This is UTD AR Film, a projection film for augmented reality: a flexible lifting screen, naked-eye AR, and a transparent image wall. It's 0.2 millimetres thick and 1320 millimetres wide, showing up to 8K resolution at a 170-degree viewing angle. It works with a projector. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-56.mp3]
+AR (20.64s): هاد Self-Electricity LED Film، فيلم LED بيولّد طاقته لحاله. توليد الطاقة والإضاءة متكاملين بشريحة وحدة، يعني استهلاكه من الكهربا صفر. ومناسب للواجهات والاستخدام الخارجي. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (19.44s): This is Self-Electricity LED Film, an LED film that generates its own power. Power generation and lighting are integrated on a single chip, so its power consumption is zero. It suits facades and outdoor use. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-57.mp3]
+AR (19.24s): هاد Hanging LED Film، فيلم LED بيتعلّق أو بينلصق على الزجاج. نفاذيته بتوصل 90 بالمية، وسماكته أقل من 2 ملم، وبتتحكّم بمحتواه عن طريق السحابة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (17.96s): This is Hanging LED Film, an LED film that hangs or sticks on glass. Its transmittance reaches 90 percent, it's less than 2 millimetres thick, and its content is managed through cloud control. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-58.mp3]
+AR (21.76s): هاد VC-Glass، زجاج مفرّغ بعزل حراري وصوتي عالي. معامل العزل الحراري إله 0.4، وبيعزل الصوت لحد 39 ديسيبل، وبيتحمّل ضغط رياح لحد 7200 باسكال. وأكبر مقاس للّوح 2.5 بـ 1.5 متر. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (23.48s): This is VC-Glass, vacuum glass with high thermal and acoustic insulation. Its U-value is 0.4, it insulates sound by 39 decibels, and it resists wind pressure of up to 7200 pascals. The largest panel is 2.5 by 1.5 metres. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-59.mp3]
+AR (24.72s): هاي سلسلة MLS M، شاشات LED كابينات داخلية ثابتة بهيكل ألمنيوم. متوفّرة بدقّات من P1.25 لحد P3.07، ومقاس الكابينة 640 بـ 480 ملم، ووزنها 7.5 كيلو. سطوعها من 400 لـ 800 nits، وصيانتها من الأمام. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (28.04s): This is the MLS M Series, fixed indoor LED cabinets with an aluminium body. It's available in pixel pitches from P1.25 to P3.07, with a cabinet size of 640 by 480 millimetres and a weight of 7.5 kilograms. Brightness runs from 400 to 800 nits, with front maintenance. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-60.mp3]
+AR (26.04s): هاي سلسلة MLS PMC، شاشات LED داخلية بتقنية Flip chip COB. دقّتها عالية جداً، من P0.9375 لحد P1.5625، وتباينها 10000 لواحد. سطوعها 800 nits، وحمايتها IP54. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (25.68s): This is the MLS PMC Series, indoor LED displays built on flip-chip COB technology. It offers very fine pixel pitches, from P0.9375 to P1.5625, with a contrast ratio of 10,000 to 1. Brightness is 800 nits, with IP54 protection. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-61.mp3]
+AR (22.84s): هاي سلسلة MLS PMH، شاشات LED كابينات داخلية ثابتة. مقاس الكابينة 600 بـ 337.5 ملم، ووزنها 5.8 كيلو بس، وسطوعها من 400 لـ 800 nits. ودقّات البكسل بنأكّدها إلك بعرض السعر. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (21.88s): This is the MLS PMH Series, fixed indoor LED cabinets. The cabinet measures 600 by 337.5 millimetres and weighs only 5.8 kilograms, with brightness from 400 to 800 nits. Pixel pitches are confirmed in your quotation. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-62.mp3]
+AR (16.68s): هاي سلسلة MLS PMU، شاشات LED داخلية أرضية بتوقف على ستاند. هيكلها من الألمنيوم المصبوب. وباقي المواصفات والدقّات بنأكّدها إلك بعرض السعر. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (16.08s): This is the MLS PMU Series, indoor floor-standing LED displays. Its body is die-cast aluminium. The remaining specifications and pixel pitches are confirmed in your quotation. Add it to your cart or request a quote, and I'm here for any question.
+
+[p-63.mp3]
+AR (28.24s): هاي سلسلة MLS L و LE و PL، شاشات LED خارجية ثابتة بحماية IP65. متوفّرة بدقّات من P2 لحد P10، ومقاس الكابينة 960 بـ 960 ملم، وصيانتها من الأمام أو من الخلف. وهي خيارنا للشاشات الإعلانية الخارجية الثابتة. السعر بيتحدّد حسب المقاس والمواصفات، فاطلب عرض سعر وبنجهّزلك إياه.
+EN (25.28s): This is the MLS L, LE and PL Series, fixed outdoor LED cabinets with IP65 protection. It's available in pixel pitches from P2 to P10, with a cabinet size of 960 by 960 millimetres and front or rear maintenance. It's our choice for fixed outdoor advertising screens. Pricing depends on size and specifications, so request a quote and we'll prepare it for you.
+
+[p-64.mp3]
+AR (30.12s): هاي سلاسل MLS للتأجير، RLC و RMC و RLH و RMH: شاشات محمولة للفعاليات، خفيفة وسريعة التركيب. دقّاتها تقريباً من P2.6 لحد P4.81، وفيها فئات داخلية بحماية IP30، وفئات خارجية بحماية IP65. اضغط على «عرض سعر»، وفريقنا بيأكّدلك المواصفات والسعر.
+EN (25.12s): These are the MLS rental series, RLC, RMC, RLH and RMH: portable displays for events that are light and quick to set up. Pixel pitches run from about P2.6 to P4.81, with indoor classes rated IP30 and outdoor classes rated IP65. Select Get a quote, and our team will confirm the specifications and price.
+
+[p-65.mp3]
+AR (17.28s): هاي سلسلة MLS MPS، بوستر LED إعلاني بيوقف على الأرض. متوفّرة بدقّات من P1.25 لحد P2.5، وسطوعها من 400 لـ 800 nits، وحمايتها IP30. ضيف المنتج للسلة أو اطلب عرض سعر، وأنا موجودة لأي سؤال.
+EN (20.20s): This is the MLS MPS Series, a floor-standing LED advertising poster. It's available in pixel pitches from P1.25 to P2.5, with brightness from 400 to 800 nits and IP30 protection. Add it to your cart or request a quote, and I'm here for any question.
